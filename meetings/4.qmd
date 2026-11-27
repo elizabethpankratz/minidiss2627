@@ -8,7 +8,7 @@ subtitle: "02 December 2026"
 ```{=html}
 <object data="minidiss2627-handout4.pdf" type="application/pdf" width="100%" height="100%" style="min-height:50vh;">
     <p>Looks like you don't have a PDF plugin for this browser.
-    That's not a problem, you can just <a href="handout1.pdf">click here to
+    That's not a problem, you can just <a href="minidiss2627-handout4.pdf">click here to
     download the PDF file.</a></p>
 </object>
 ```
@@ -25,7 +25,7 @@ subtitle: "02 December 2026"
 
 ### Before our next meeting
 
-- **For the ethics team (Eve, Ella, Leo, Shuhei):** Edit/polish these responses as needed. Elect one of you to actually input them into the actual ethics form and elect somebody else to upload the information sheet PDF and consent page image (linked above).
+- **For the ethics team (Eve, Ella, Leo, Shuhei):** Edit/polish these responses as needed. Elect one of you to actually input them into the ethics form and upload the information sheet PDF and consent page image (linked above).
   - **For the person who actually submits the application:** At the end, "add your signature" (click a button) and submit the form, which will send it out to everybody else to sign off on.
 - **Then, for everybody:** Add your signatures to the ethics form so that it can be submitted for review.
   - To add your signature, scroll all the way down to a link that says **"Add my signature to the application"** and click on that.
