@@ -30,16 +30,11 @@ website:
           - meetings/1.qmd
           - meetings/2.qmd
           - meetings/3.qmd
-          # - href: meetings/4.qmd
-          #   text: '4: Our experiment design'
-          # - href: meetings/5.qmd
-          #   text: '5: Applying for ethical approval'
-          # - href: meetings/6.qmd
-          #   text: '6: Live R practice analysis'
-          # - href: meetings/7.qmd
-          #   text: '7: TBD'
-          # - href: meetings/8.qmd
-          #   text: '8: Structuring and writing a research paper'
+          - meetings/4.qmd
+          # - meetings/5.qmd
+          # - meetings/6.qmd
+          # - meetings/7.qmd
+          # - meetings/8.qmd
             
       - section: "Additional resources"
         contents:
