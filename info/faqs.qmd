@@ -61,6 +61,7 @@ If you have a question about the minidiss course overall, then you can contact t
 - The more papers you read and interact with, the stronger and more well-founded your argument will be.
 - Double-check that you've covered all the widely-cited key papers (e.g., by searching keywords on Google Scholar and looking for papers cited >100 or especially >1000 times).
 - After that: you've probably read enough when all your target questions are answered and all the claims that you want to make are justified/supported by the literature.
+- For our project, since it brings together several different topics, I think it's unlikely you'd be able to set the scene sufficiently with less than ten papers. And the more, the better.
 
 
 ## Research report
